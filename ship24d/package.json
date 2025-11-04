@@ -1,0 +1,26 @@
+{
+  "name": "ship24",
+  "version": "1.0.0",
+  "description": "Ship24 - simple shipping tracker with admin panel (Express + SQLite)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "NODE_ENV=production node server.js",
+    "seed": "node scripts/seed.js",
+    "screenshot": "node scripts/screenshot.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.48.2"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-session": "^1.17.3",
+    "nanoid": "^5.0.7",
+    "sqlite3": "^5.1.7"
+  }
+}
+

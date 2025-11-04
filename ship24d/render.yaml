@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: ship24
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    postdeployCommand: npm run seed
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: SEED_ADMIN_EMAIL
+        value: admin@ship24.live
+      - key: SEED_ADMIN_PASSWORD
+        value: admin123
+      - key: DB_PATH
+        value: /var/data/data.sqlite
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1
+
+
